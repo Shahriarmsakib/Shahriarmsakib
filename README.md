@@ -60,7 +60,7 @@ F. B. Ashraf, S. M. M. Alam, <b>S. M. Sakib</b><br>
 
 | Project | What it does | Stack |
 |---|---|---|
-| [EMG-Robust](https://github.com/Shahriarmsakib/emg-robust-toolkit) | Stress-testing toolkit for surface-EMG hand-pose models: injects controlled noise, channel dropout, amplitude loss and timing shift, and reports how much each model's 3D hand-landmark error grows. *Paper submitted.* | PyTorch |
+| [EMG-Robust](https://github.com/Shahriarmsakib/emg-robust-toolkit) | Stress-testing toolkit for surface-EMG hand-pose models: injects controlled noise, channel dropout, amplitude loss and timing shift, and reports how much each model's 3D hand-landmark error grows. *Accepted at HRI 2027* ([preprint](https://doi.org/10.5281/zenodo.24812118)). | PyTorch |
 | [Facial expression recognition](https://github.com/Shahriarmsakib/Facial-Expression-Recognition-using-CNN) | Seven-class emotion recognition on FER2013 (custom CNN vs. VGG16, with and without augmentation), deployed as a real-time webcam demo | TensorFlow/Keras, OpenCV |
 | [Room occupancy estimation](https://github.com/Shahriarmsakib/Room-Occupancy-Estimation) | Occupancy prediction from a multi-sensor (light, sound, CO₂, temperature, motion) dataset with heavy class imbalance; compares classical models and data representations | scikit-learn, Keras |
 | [Airbrush: real-time air drawing](https://github.com/Shahriarmsakib/Virtual-canvas) | Touchless drawing from a webcam: tracks a colored fingertip marker (HSV thresholding, morphology, contour centroid) and paints on a virtual canvas with an on-screen palette | OpenCV |
